@@ -4,9 +4,7 @@
 
 ### hola, soy Miwel ✦
 
-- 🃏 ahora mismo estoy haciendo **Tragoteca**, un juego de cartas para la previa
-- 🎨 me flipa que la web se vea bonita, no solo que funcione
-- ⚡ si compila, se queda
+🃏 ahora mismo estoy haciendo **Tragoteca**, un juego de cartas para la previa
 
 <p align="center">
   <img src="assets/tragoteca.svg" width="100%" alt="Ahora mismo en el horno: Tragoteca, el juego de cartas para la previa">
