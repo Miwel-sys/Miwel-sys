@@ -10,6 +10,12 @@
   <img src="assets/tragoteca.svg" width="100%" alt="Ahora mismo en el horno: Tragoteca, el juego de cartas para la previa">
 </p>
 
+🎮 Y con un colega, **KH3 Online**: un mod para pasarnos Kingdom Hearts III juntos por internet, cada uno en su PC
+
+<p align="center">
+  <img src="assets/kh3online.svg" width="100%" alt="KH3 Online: Kingdom Hearts III a dos, cada uno en su PC. Estado: en partida">
+</p>
+
 ### Con lo que trasteo
 
 <p align="left">
