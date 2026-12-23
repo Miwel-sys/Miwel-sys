@@ -2,22 +2,28 @@
   <img src="assets/banner.svg" width="100%" alt="Miwel">
 </p>
 
-### Hola, soy Miwel ✦
+### Hi, I'm Miwel ✦
 
-🃏 Ahora mismo estoy haciendo **Tragoteca**, un juego de cartas para la previa
-
-<p align="center">
-  <img src="assets/tragoteca.svg" width="100%" alt="Ahora mismo en el horno: Tragoteca, el juego de cartas para la previa">
-</p>
-
-🎮 Y con un colega, **Kindred Hearts**: un mod para pasarnos Kingdom Hearts III juntos por internet, cada uno en su PC
+🃏 Right now I'm making **Tragoteca**, a card game for pre-drinks
 
 <p align="center">
-  <img src="assets/kindredhearts.svg" width="100%" alt="Kindred Hearts: Kingdom Hearts III a dos, cada uno en su PC. Estado: en partida">
+  <img src="assets/tragoteca.svg" width="100%" alt="Tragoteca: the card game for pre-drinks. Status: cooking">
 </p>
 
-### Con lo que trasteo
+🎮 With a friend, **Kindred Hearts**: a mod to play through Kingdom Hearts III together online, each on our own PC
+
+<p align="center">
+  <img src="assets/kindredhearts.svg" width="100%" alt="Kindred Hearts: Kingdom Hearts III for two, each on their own PC. Status: in game">
+</p>
+
+🥷 And **Ladronzuelo** (“little thief”): a Windows app that saves the video or the audio from almost any link
+
+<p align="center">
+  <img src="assets/ladronzuelo.svg" width="100%" alt="Ladronzuelo: paste a link, keep the video, or just the audio. Status: on the loose">
+</p>
+
+### What I tinker with
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=js,html,css,vite,nodejs,git,github,vscode&theme=dark&perline=8" alt="JavaScript, HTML, CSS, Vite, Node.js, Git, GitHub y VS Code">
+  <img src="https://skillicons.dev/icons?i=js,html,css,vite,nodejs,git,github,vscode&theme=dark&perline=8" alt="JavaScript, HTML, CSS, Vite, Node.js, Git, GitHub and VS Code">
 </p>
