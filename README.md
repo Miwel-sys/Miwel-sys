@@ -4,10 +4,10 @@
 
 ### Hi, I'm Miwel ✦
 
-🃏 Right now I'm making **Tragoteca**, a card game for pre-drinks
+🥷 Right now I'm making **Ladronzuelo** (“little thief”): a Windows app that saves video or audio from almost any link
 
 <p align="center">
-  <img src="assets/tragoteca.svg" width="100%" alt="Tragoteca: the card game for pre-drinks. Status: cooking">
+  <img src="assets/ladronzuelo.svg" width="100%" alt="Ladronzuelo: paste a link, keep the video, or just the audio. Status: on the loose">
 </p>
 
 🎮 With a friend, **Kindred Hearts**: a mod to play through Kingdom Hearts III together online, each on our own PC
@@ -16,10 +16,10 @@
   <img src="assets/kindredhearts.svg" width="100%" alt="Kindred Hearts: Kingdom Hearts III for two, each on their own PC. Status: in game">
 </p>
 
-🥷 And **Ladronzuelo** (“little thief”): a Windows app that saves the video or the audio from almost any link
+🃏 And **Tragoteca**, a card game for pre-drinks
 
 <p align="center">
-  <img src="assets/ladronzuelo.svg" width="100%" alt="Ladronzuelo: paste a link, keep the video, or just the audio. Status: on the loose">
+  <img src="assets/tragoteca.svg" width="100%" alt="Tragoteca: the card game for pre-drinks. Status: pouring">
 </p>
 
 ### What I tinker with
