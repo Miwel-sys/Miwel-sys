@@ -7,7 +7,7 @@
 🥷 Right now I'm making **Ladronzuelo** (“little thief”): a Windows app that saves video or audio from almost any link
 
 <p align="center">
-  <img src="assets/ladronzuelo.svg" width="100%" alt="Ladronzuelo: paste a link, keep the video, or just the audio. Status: on the loose">
+  <a href="https://github.com/Miwel-sys/ladronzuelo"><img src="assets/ladronzuelo.svg" width="100%" alt="Ladronzuelo: paste a link, keep the video, or just the audio. Status: on the loose"></a>
 </p>
 
 🎮 With a friend, **Kindred Hearts**: a mod to play through Kingdom Hearts III together online, each on our own PC
