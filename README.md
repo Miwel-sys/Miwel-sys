@@ -4,7 +4,7 @@
 
 ### Hi, I'm Miwel ✦
 
-🥷 Right now I'm making **Ladronzuelo** (“little thief”): a Windows app that saves video or audio from almost any link
+🥷 Right now I'm making **Ladronzuelo** (“little thief”): an app for Windows and Linux that saves video or audio from almost any link
 
 <p align="center">
   <a href="https://github.com/Miwel-sys/ladronzuelo"><img src="assets/ladronzuelo.svg" width="100%" alt="Ladronzuelo: paste a link, keep the video, or just the audio. Status: on the loose"></a>
